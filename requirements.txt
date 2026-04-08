@@ -1,0 +1,28 @@
+# LangChain (core + ecosystem)
+langchain
+langchain-core
+langchain-community
+
+# OpenAI Integration (new official SDK)
+langchain-openai
+openai>=1.0.0
+
+# Anthropic (Claude)
+langchain-anthropic
+anthropic
+
+# Google Gemini
+langchain-google-genai
+google-generativeai
+
+# Hugging Face
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment variables
+python-dotenv
+
+# ML / utilities
+numpy
+scikit-learn

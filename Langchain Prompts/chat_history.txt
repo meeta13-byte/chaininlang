@@ -1,0 +1,2 @@
+HumanMessage(content="I'm having trouble logging into my account, it says my password is incorrect.")
+AIMessage(content="I'm sorry to hear that. You can reset your password by clicking the 'Forgot Password' link on the login page, and an email will be sent to your registered address with further instructions.")
